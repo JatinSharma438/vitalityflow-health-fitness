@@ -1,0 +1,7 @@
+{
+  "name": "VitalityFlow Health & Fitness",
+  "description": "A premium, AI-powered health and fitness dashboard for tracking workouts, BMI, and receiving personalized AI wellness coaching.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
